@@ -1,6 +1,6 @@
 # Git Commands
 
-## What is a git ?
+## What is a git =
 
 Git ek open-source version control system hai, jiska use software development me hota hai. Iska basic kaam hota hai code ko track karna, manage karna, aur multiple logon ke saath collaboration ko asaan banana.
 

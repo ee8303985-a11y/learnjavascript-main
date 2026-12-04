@@ -10,7 +10,7 @@ is command se index.html file bn jayegi pr vah file empty hogi.
 
 yadi hum kisi folder ke andar jana hai to cd command use krke jaya ja skta hai.
 
-### cd pictures:
+### cd pictures@
 
 is command se hum pictures folder me chle jayenge
 
